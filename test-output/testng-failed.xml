@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Capstone Project Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="OpenCart Tests(failed)">
+    <classes>
+      <class name="com.wipro.CapstoneProject.OpenCartTests">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="testAddProductsFromAllCategoriesAndCheckout"/>
+        </methods>
+      </class> <!-- com.wipro.CapstoneProject.OpenCartTests -->
+    </classes>
+  </test> <!-- OpenCart Tests(failed) -->
+</suite> <!-- Failed suite [Capstone Project Suite] -->
